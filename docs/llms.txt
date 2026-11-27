@@ -1,0 +1,8 @@
+# GEO Agent Audit Lite
+
+> Empirical 10-site Chinese Tech & AI Platform llms.txt / MCP readiness benchmark + free online llms.txt generator.
+
+## Links
+- [Live Web Benchmark & Generator](https://misaka-mis.github.io/geo-agent-audit-lite/)
+- [GitHub Repository (MIT)](https://github.com/misaka-mis/geo-agent-audit-lite)
+- [Pro v1.0 Audit Kit](https://afdian.com/a/dismuse)

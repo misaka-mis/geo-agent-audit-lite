@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://misaka-mis.github.io/geo-agent-audit-lite/sitemap.xml
