@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEO Agent Audit Lite — 国内 10 站 llms.txt 与 AI Agent 友好度实测</title>
+  <style>
+    body { font-family: system-ui, "Microsoft YaHei", sans-serif; margin: 0; background: #0f172a; color: #f8fafc; padding: 24px; line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #34d399; }
+    .btn { display: inline-block; background: #16a34a; color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .btn.sec { background: #334155; margin-left: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+    th, td { padding: 8px; border-bottom: 1px solid #334155; text-align: left; }
+    pre { background: #0f172a; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>GEO Agent Audit Lite (MIT)</h1>
+      <p>基于 MIT 开源引擎 <code>Octopus agent-ready-radar</code> 对国内 10 个主流技术与 AI 平台的实测基准。</p>
+      <p>
+        <a class="btn" href="https://afdian.com/a/dismuse" target="_blank">获取 Pro v1.0 完整体检包（HTML报告+模板）</a>
+        <a class="btn sec" href="https://github.com/misaka-mis/geo-agent-audit-lite" target="_blank">GitHub 开源仓库</a>
+      </p>
+    </div>
+    <div class="card">
+      <h2>10 站点实测核心结论</h2>
+      <ul>
+        <li><code>/robots.txt</code> 有效率：<strong>10/10 (100.0%)</strong></li>
+        <li><code>/llms.txt</code>、<code>/agents.md</code>、<code>/.well-known/mcp.json</code> 有效率：<strong>0/10 (0.0%)</strong></li>
+        <li>Soft-404 假阳性幻觉：<strong>25/25 (100.0%)</strong> 朴素 HTTP 200 未通过结构校验（其中 <strong>24/25, 96.0%</strong> 为 HTML/首页跳转/登录页幻觉）</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>快速修复模板（可直接复制部署到网站根目录）</h2>
+      <pre># /llms.txt
+# Your Site Name
+> Concise summary for AI agents.
+
+## Docs
+- [Home](https://yourdomain.com)</pre>
+    </div>
+  </div>
+</body>
+</html>
